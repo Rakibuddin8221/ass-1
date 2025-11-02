@@ -1,0 +1,101 @@
+
+
+
+/* Nav bar style */
+.haa{
+    margin: 20px 150px;
+
+}
+.na{ margin: 0px 160px;
+    justify-content: space-between;
+    display: flex;
+}
+.nav-btn{
+    width: 116px;
+    height: 52px;
+    color: #006A50;
+    background-color: aliceblue;
+    border-radius: 5px;
+
+}
+
+
+.name{
+    font-weight: bolder;
+    font-size: larger;
+     width: 222px;
+     height: 38px; 
+    
+}
+
+/* banner style */
+.sec-main{
+    background-color: #C6E4D6;
+    /* width: 80%; */
+    /* height: 566px; */
+    display: flex;
+    margin: 20px 150px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 100px;
+    border-radius: 10px;
+}
+
+.banner-main{
+    display: flex;
+}
+.main-title{
+    font-weight: bold;
+    height: 201px;
+    width: 700px;
+}
+.banner-title{
+    font-weight: 500;
+    color: rgba(14, 14, 14, 0.5);
+    font-size: large;
+}
+.main-title{
+    font-weight: bold;
+    font-size: 56px;
+    
+
+} 
+.banner-btn{
+    width: 270px;
+    height: 56px;
+    background-color: #006A50;
+    color: #FFFFFF;
+    border-radius: 10px;
+
+ /* pillar style
+ /* .pillar{ */
+    margin: 80px 160px;
+    
+
+
+ }
+ /* .p-title{ */
+    font-weight: bold;
+    font-size: 40px;
+
+ }
+ .card-h{
+    align-items: center;
+    display: grid;
+ }
+ /* .cardd{ */
+    height: 244px;
+    width: 302px;
+    background-color: #FFFFFF;
+
+ */
+
+ }
+
+ /* .dibba{ */
+    display: flex;
+
+ }
+ .card-flex{
+    display: flex;
+ }
